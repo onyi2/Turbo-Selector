@@ -1,0 +1,8 @@
+{
+  "name": "Turbo Selector",
+  "description": "Professional football intelligence and statistical selection engine. Ranks global matches by probability and flags value selections and betting traps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

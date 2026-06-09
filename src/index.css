@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@500;700;800&family=JetBrains+Mono:wght@400;700&display=swap');
+
+@theme {
+  --color-[#CFFC02]: #1565FF;
+  --color-brand: #1565FF;
+  --color-brand-sec: #00A3FF;
+  --color-brand-acc: #4CC9FF;
+  --color-brand-dim: rgba(21, 101, 255, 0.1);
+  --color-brand-hover: #00A3FF;
+  
+  --color-dark-bg: #081120;
+  --color-dark-card: #16233D;
+  --color-dark-border: #243552;
+  --color-dark-gray: #101B30;
+  
+  --color-dim-text: #CBD5E1;
+  --color-deep-dim: #94A3B8;
+  
+  --color-elite: #00E676;
+  --color-strong: #7CFF00;
+  --color-medium: #FFD54F;
+  --color-risky: #FF7043;
+  --color-avoid: #FF1744;
+  
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Manrope", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  background-color: #081120;
+  color: #e2e8f0;
+}
+
+/* Elegant Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #081120;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #243552;
+  border-radius: 99px;
+  transition: background 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1565FF;
+}
+
+/* Futuristic Scanner Wave animation */
+@keyframes scanning {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+.scanner-line {
+  animation: scanning 3s linear infinite;
+}
+
